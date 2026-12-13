@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.soccerdt.app",
+      "sha256_cert_fingerprints": [
+        "D9:EA:19:D9:DB:E7:A4:0C:01:82:89:57:D8:DB:5E:21:D3:67:89:E2:55:93:74:E2:11:5B:06:6F:61:C4:7D:CF"
+      ]
+    }
+  }
+]
