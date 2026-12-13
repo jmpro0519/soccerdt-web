@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "com.soccerdt.app",
       "sha256_cert_fingerprints": [
-        "D9:EA:19:D9:DB:E7:A4:0C:01:82:89:57:D8:DB:5E:21:D3:67:89:E2:55:93:74:E2:11:5B:06:6F:61:C4:7D:CF"
+        "D9:EA:19:D9:DB:E7:A4:0C:01:82:89:57:D8:DB:5E:21:D3:67:89:E2:55:93:74:E2:11:5B:06:6F:61:C4:7D:CF",
+        "9B:AF:82:BC:46:77:89:A5:24:8F:C8:4E:43:A0:E9:22:33:12:CF:84:C7:3E:FF:A6:27:87:26:C1:B9:1D:C5:D0"
       ]
     }
   }
